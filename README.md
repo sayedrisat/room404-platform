@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/room404-logo.png" alt="ROOM_404 logo" width="160" />
+</p>
+
 # ROOM_404 Platform
 
 ROOM_404 is building its own platform website: a project gallery with feature credits for every developer, plus a services page where clients give work to the platform.
@@ -33,3 +37,13 @@ Clients do not hire an individual developer directly. Work is given to the platf
 | Contributor | Claims one issue and submits a PR for review |
 
 Project start: 1 January 2027.
+
+## Brand
+
+Logo and colors are fixed. Read [docs/BRAND.md](docs/BRAND.md) before building any UI.
+
+- Logo: `assets/room404-logo.png`
+- Color scheme image: `assets/brand-color-scheme.png`
+- Rule: black more, red less. Red only for action and focus.
+- Dark and light mode both required, using the CSS variables in the brand guide.
+- In light mode, put the logo inside a black circle. Do not put it directly on white.
