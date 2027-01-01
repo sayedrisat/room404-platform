@@ -253,7 +253,7 @@ function formatIst(timestamp, timeZone) {
     hour12: true,
   }).formatToParts(new Date(timestamp));
   const part = (type) => parts.find((item) => item.type === type)?.value;
-  return `${part('weekday')} ${part('day')} ${part('month')}, ${part('hour')}:${part('minute')} ${part('dayPeriod').toLowerCase()} IST`;
+  return `${part('weekday')} ${part('day')} ${part('month')}, ${part('hour')}:${part('minute')} ${part('dayPeriod').toLowerCase()} BST (Asia/Dhaka)`;
 }
 
 function marker(kind, data) {
